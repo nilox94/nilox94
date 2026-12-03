@@ -17,13 +17,13 @@ A regex eating 400 ms under load is a bug you cannot see. So I instrument the th
 
 ## pull requests
 
-| Project | Description | PRs |
-| :-- | :-- | :-- |
-| [ClickHouse/clickpy](https://github.com/ClickHouse/clickpy) | PyPI analytics on ClickHouse | [2](https://github.com/ClickHouse/clickpy/pulls?q=is%3Apr+author%3Anilox94) |
-| [tobilg/polyglot](https://github.com/tobilg/polyglot) | SQL transpiler | [1](https://github.com/tobilg/polyglot/pulls?q=is%3Apr+author%3Anilox94) |
-| [cajal-technologies/talos](https://github.com/cajal-technologies/talos) | Wasm interpreter in Lean | [1](https://github.com/cajal-technologies/talos/pulls?q=is%3Apr+author%3Anilox94) |
-| [dlukanin/node-pexels](https://github.com/dlukanin/node-pexels) | Pexels API client | [3](https://github.com/dlukanin/node-pexels/pulls?q=is%3Apr+author%3Anilox94) |
-<!-- | [BetterStackHQ/clickhouse-analyzer](https://github.com/BetterStackHQ/clickhouse-analyzer) | SQL analyzer | [1](https://github.com/BetterStackHQ/clickhouse-analyzer/pulls?q=is%3Apr+author%3Anilox94) | -->
+| Project | Description |
+| :-- | :-- |
+| [ClickHouse/clickpy](https://github.com/ClickHouse/clickpy/pulls?q=is%3Apr+author%3Anilox94) | PyPI analytics on ClickHouse |
+| [tobilg/polyglot](https://github.com/tobilg/polyglot/pulls?q=is%3Apr+author%3Anilox94) | SQL transpiler |
+| [cajal-technologies/talos](https://github.com/cajal-technologies/talos/pulls?q=is%3Apr+author%3Anilox94) | Lean inference over WASM binaries |
+| [dlukanin/node-pexels](https://github.com/dlukanin/node-pexels/pulls?q=is%3Apr+author%3Anilox94) | Pexels API client |
+<!-- | [BetterStackHQ/clickhouse-analyzer](https://github.com/BetterStackHQ/clickhouse-analyzer/pulls?q=is%3Apr+author%3Anilox94) | SQL analyzer | -->
 
 ## migrations
 
