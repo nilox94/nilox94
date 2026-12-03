@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="danilo gomez, madrid, traces, migrations, sql">
+  <rect width="1000" height="240" fill="#ffffff"/>
+  <text x="956" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e">EXPLAIN (ANALYZE, BUFFERS)</text>
+  <text x="44" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="42" font-weight="600" letter-spacing="-1" fill="#1f2328">danilo gómez</text>
+  <text x="44" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#59636e">madrid · utc+1 · traces, migrations, sql</text>
+  <line x1="44" y1="148" x2="956" y2="148" stroke="#d1d9e0" stroke-width="1"/>
+  <text x="44" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#59636e" xml:space="preserve"><tspan fill="#1a7f37">-&gt;</tspan>  Seq Scan on oss_packages       2 on PyPI, 1 Collector processor</text>
+  <text x="44" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#59636e" xml:space="preserve"><tspan fill="#1a7f37">-&gt;</tspan>  Index Scan using traces_idx    cron + worker + db, joined into one trace</text>
+  <text x="44" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#59636e" xml:space="preserve"><tspan fill="#1a7f37">-&gt;</tspan>  Index Scan using migrations    100M+ rows moved, 1B-row schemas evolved live</text>
+  <text x="956" y="224" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1a7f37">Execution Time: 9 years</text>
+</svg>
