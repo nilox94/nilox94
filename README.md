@@ -1,7 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="danilo gómez — madrid, utc+1" src="assets/banner-light.svg">
-</picture>
+<img alt="danilo gómez — madrid, utc+1" src="assets/header-dark.svg#gh-dark-mode-only">
+<img alt="danilo gómez — madrid, utc+1" src="assets/header-light.svg#gh-light-mode-only">
 
 I build the parts of distributed systems nobody wants to own: traces that actually join up, migrations that finish without a maintenance window, and SQL that stops lying about its own latency.
 
