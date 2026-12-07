@@ -36,5 +36,5 @@
 
   <!-- footer -->
   <text class="meta" x="36" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Buffers: shared hit=4096 read=0</text>
-  <text class="footer" x="964" y="244" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">Execution Time: 9 years</text>
+  <text class="footer" x="964" y="244" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">Execution Time: 9.9 years</text>
 </svg>
